@@ -92393,5 +92393,55 @@
     "timestamp": "2026-12-01T12:07:03",
     "ticker": "JPM",
     "price": 322.31
+  },
+  {
+    "timestamp": "2026-12-01T13:07:02",
+    "ticker": "GARAN",
+    "price": 140.7
+  },
+  {
+    "timestamp": "2026-12-01T13:07:02",
+    "ticker": "TUPRS",
+    "price": 342.0
+  },
+  {
+    "timestamp": "2026-12-01T13:07:02",
+    "ticker": "BIMAS",
+    "price": 373.25
+  },
+  {
+    "timestamp": "2026-12-01T13:07:02",
+    "ticker": "TCELL",
+    "price": 89.45
+  },
+  {
+    "timestamp": "2026-12-01T13:07:02",
+    "ticker": "FROTO",
+    "price": 69.6
+  },
+  {
+    "timestamp": "2026-12-01T13:07:02",
+    "ticker": "MSFT",
+    "price": 487.2
+  },
+  {
+    "timestamp": "2026-12-01T13:07:02",
+    "ticker": "GOOGL",
+    "price": 295.16
+  },
+  {
+    "timestamp": "2026-12-01T13:07:02",
+    "ticker": "AMZN",
+    "price": 258.74
+  },
+  {
+    "timestamp": "2026-12-01T13:07:02",
+    "ticker": "META",
+    "price": 633.47
+  },
+  {
+    "timestamp": "2026-12-01T13:07:02",
+    "ticker": "JPM",
+    "price": 322.31
   }
 ]
